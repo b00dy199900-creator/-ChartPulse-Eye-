@@ -1,0 +1,18 @@
+.gradle/
+**/build/
+local.properties
+*.iml
+.idea/
+.DS_Store
+
+# Sensitive files
+.env
+.env.*
+*.jks
+*.keystore
+secrets.properties
+local.properties
+
+# Build files
+.gradle/
+**/build/
