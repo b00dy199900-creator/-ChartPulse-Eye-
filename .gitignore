@@ -16,3 +16,4 @@ local.properties
 # Build files
 .gradle/
 **/build/
+.github/workflows/build-apk.yml
