@@ -32,7 +32,7 @@ class ChartPulseApiClient(
     }
 
     fun claimNextTask(): EyeTaskPollResult {
-        val response = request("GET", "$BASE_URL/eye/tasks/next-analysis")
+        val response = request("GET", "$BASE_URL/eye/tasks/next")
         if (response.first !in 200..299) {
             return EyeTaskPollResult.Failed(
                 safeError(response.second, response.first), response.first
