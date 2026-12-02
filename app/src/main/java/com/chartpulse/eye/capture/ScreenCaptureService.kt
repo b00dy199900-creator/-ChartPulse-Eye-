@@ -236,6 +236,7 @@ class ScreenCaptureService : Service() {
                     if (!bitmap.isRecycled) bitmap.recycle()
                     processingFrame.set(false)
                 }
+                }
             }, captureHandler)
 
             Log.i(TAG, "Screen capture initialized: ${width}x${height}")
